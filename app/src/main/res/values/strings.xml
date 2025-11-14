@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">App Navigation</string>
+    <string name="map1">1. AK House</string>
+    <string name="map2">2. AK Senate</string>
+    <string name="map3">3. NC House</string>
+    <string name="map4">4. NC Senate</string>
+    <string name="map5">5. NY House</string>
+    <string name="map6">6. NY Senate</string>
+    <string name="map7">7. OR House</string>
+    <string name="map8">8. OR Senate</string>
+    <string name="map9">9. MI House</string>
+    <string name="map10">10. MI Senate</string>
+    <string name="map11">11. VA House</string>
+    <string name="map12">12. VA Senate</string>
+    <string name="contact_button">Contact</string>
+    <string name="back">Back</string>
+</resources>
